@@ -10,6 +10,11 @@ from validation import validate
 app = FastAPI()
 
 
+@app.get("/")
+def root():
+    return {"status": "ok"}
+
+
 @app.get("/health")
 async def health():
     return {"status": "ok"}

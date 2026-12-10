@@ -4,7 +4,8 @@ import traceback
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 
-from session import ack, engine
+from compiler import CACHE, compile_text
+from session import SESSIONS, ack, engine
 from validation import validate
 
 app = FastAPI()
